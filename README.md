@@ -1,19 +1,16 @@
-# Loan Prediction — Educational ML Project
+# Loan Prediction
 
-This repository explores machine-learning classification for a loan-approval-style target. The existing project notes indicate that at least some inputs may be randomly generated or synthetic.
+An educational machine-learning project exploring a loan-approval-style classification problem.
 
-## How to evaluate it
-
-- Confirm the provenance and meaning of every feature and label.
-- Inspect class balance, missing values, and possible target leakage.
-- Split data before fitting preprocessing steps.
-- Compare with a simple baseline and report precision, recall, F1-score, confusion matrix, and calibration where relevant.
-- Fix random seeds and record the dataset version and package versions.
+## Modelling workflow
+- Inspect feature definitions, target labels, missing values and class balance.
+- Establish a simple baseline before comparing models.
+- Split data before fitting preprocessing steps to avoid leakage.
+- Evaluate precision, recall, F1-score, confusion matrix and calibration—not accuracy alone.
+- Record dataset provenance, random seeds and package versions.
 
 ## Run
+Inspect the repository's notebook/script and dependency manifest, create an isolated Python environment, install the declared packages and execute the relevant entry point.
 
-Inspect the repository's scripts/notebooks and dependency files, create a Python 3 virtual environment, install the declared dependencies, and run the appropriate entry point. Do not assume synthetic example inputs represent real applicants.
-
-## Critical limitation
-
-**Do not use this project to approve, reject, rank, or price real loan applications.** Synthetic or unvalidated data cannot establish creditworthiness or fairness. Real credit decisions require lawful data use, rigorous validation, explainability, bias testing, privacy controls, human oversight, and applicable regulatory review.
+## Responsible-use limitation
+This project is not suitable for approving, rejecting, ranking or pricing real loan applicants. Any real credit decision system requires lawful data use, representative validation, explainability, fairness and bias testing, privacy safeguards, human oversight and regulatory review. Synthetic or unvalidated data cannot establish creditworthiness.
